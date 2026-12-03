@@ -8,7 +8,7 @@
 - **Focus Areas:** Data Structures and Algorithms (DSA) in C++, Database Management Systems, and core Web Development.
 
 ## Semester 3 Onwards
-- **Specialisation Track:** <Choose one: Full-Stack / Data Science / Cybersecurity / DevOps> — building projects in this track and applying what I learn in future coursework.
+- **Specialisation Track:** Data Science — building end-to-end data analysis and machine learning projects and applying this specialisation in upcoming semester coursework.
 
 ## Target Certification (Before End of Semester 2)
-- <Choose one certification, e.g., GitHub Foundations / Harvard CS50x / AWS Cloud Practitioner>
+- GitHub Foundations Certification
