@@ -1,0 +1,13 @@
+==========================================
+Name: kartikay | Roll No: 2601730226
+Date: Thu Dec  3 15:21:45 UTC 2026
+==========================================
+CPU: Intel(R) Core(TM) i5-14450HX (16 cores)
+Memory: Total 11Gi | Used 564Mi
+Top 3 Processes by CPU:
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     85 systemd-udevd    0.0
+    319 bash             0.0
+==========================================
+Report generated successfully.
